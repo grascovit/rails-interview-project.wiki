@@ -2,8 +2,12 @@
 
 ### List questions [GET]
 
-Returns a collection of questions. Each question includes user, answers and answer user. 
+Returns a collection of questions. Requires the `Authorization` header to be present and be a valid API key (e.g Token token=3501ee988ad4dc9c2ea51c28ff48c425). Each question includes user, answers and answer user. 
 If the 'query' param is present, then return only questions that contain the specified query on it's title (case insensitive).
+
++ Headers
+
+    Authorization: Token token=valid Tenant API key
 
 + Parameters
     + query (optional)
