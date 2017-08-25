@@ -7,7 +7,9 @@ If the 'query' param is present, then return only questions that contain the spe
 
 + Headers
 
-    Authorization: Token token=valid Tenant API key
+        
+      Authorization: Token token=a valid Tenant API key
+        
 
 + Parameters
     + query (optional)
